@@ -1,0 +1,157 @@
+   0.005494167s  INFO prepare_target{force=false package_id=lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust) target="lc3_vm_rust"}: cargo::core::compiler::fingerprint: fingerprint error for lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("lc3_vm_rust", ["lib"], "/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust/src/lib.rs", Edition2021) }
+   0.005767584s  INFO prepare_target{force=false package_id=lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust) target="lc3_vm_rust"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust/target/debug/.fingerprint/lc3-vm-rust-7f1896692364aea2/lib-lc3_vm_rust`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: std::backtrace::Backtrace::capture
+   2: cargo_util::paths::read_bytes
+   3: cargo_util::paths::read
+   4: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   5: cargo::core::compiler::fingerprint::prepare_target
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: std::rt::lang_start_internal
+  17: _main
+   0.016029834s  INFO prepare_target{force=false package_id=termios v0.3.3 target="termios"}: cargo::core::compiler::fingerprint: fingerprint error for termios v0.3.3/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("termios", ["lib"], "/Users/ranjandasgupta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/termios-0.3.3/src/lib.rs", Edition2015) }
+   0.016040042s  INFO prepare_target{force=false package_id=termios v0.3.3 target="termios"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust/target/debug/.fingerprint/termios-5ceda832102494ef/lib-termios`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: std::backtrace::Backtrace::capture
+   2: cargo_util::paths::read_bytes
+   3: cargo_util::paths::read
+   4: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   5: cargo::core::compiler::fingerprint::prepare_target
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   9: cargo::ops::cargo_compile::compile_ws
+  10: cargo::ops::cargo_compile::compile_with_exec
+  11: cargo::ops::cargo_compile::compile
+  12: cargo::commands::check::exec
+  13: <cargo::cli::Exec>::exec
+  14: cargo::main
+  15: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  16: std::rt::lang_start::<()>::{closure#0}
+  17: std::rt::lang_start_internal
+  18: _main
+   0.016171875s  INFO prepare_target{force=false package_id=libc v0.2.179 target="libc"}: cargo::core::compiler::fingerprint: fingerprint error for libc v0.2.179/Check { test: false }/TargetInner { ..: lib_target("libc", ["lib"], "/Users/ranjandasgupta/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/libc-0.2.179/src/lib.rs", Edition2021) }
+   0.016176042s  INFO prepare_target{force=false package_id=libc v0.2.179 target="libc"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust/target/debug/.fingerprint/libc-d6c318ac2c72b5b7/lib-libc`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: std::backtrace::Backtrace::capture
+   2: cargo_util::paths::read_bytes
+   3: cargo_util::paths::read
+   4: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   5: cargo::core::compiler::fingerprint::prepare_target
+   6: cargo::core::compiler::compile
+   7: cargo::core::compiler::compile
+   8: cargo::core::compiler::compile
+   9: <cargo::core::compiler::build_runner::BuildRunner>::compile
+  10: cargo::ops::cargo_compile::compile_ws
+  11: cargo::ops::cargo_compile::compile_with_exec
+  12: cargo::ops::cargo_compile::compile
+  13: cargo::commands::check::exec
+  14: <cargo::cli::Exec>::exec
+  15: cargo::main
+  16: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  17: std::rt::lang_start::<()>::{closure#0}
+  18: std::rt::lang_start_internal
+  19: _main
+   0.016438417s  INFO prepare_target{force=false package_id=lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust) target="lc3_vm_rust"}: cargo::core::compiler::fingerprint: fingerprint error for lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("lc3_vm_rust", ["lib"], "/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust/src/lib.rs", Edition2021) }
+   0.016442875s  INFO prepare_target{force=false package_id=lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust) target="lc3_vm_rust"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust/target/debug/.fingerprint/lc3-vm-rust-437258dfcdec575d/test-lib-lc3_vm_rust`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: std::backtrace::Backtrace::capture
+   2: cargo_util::paths::read_bytes
+   3: cargo_util::paths::read
+   4: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   5: cargo::core::compiler::fingerprint::prepare_target
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: std::rt::lang_start_internal
+  17: _main
+   0.016571125s  INFO prepare_target{force=false package_id=lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust) target="lc3-vm-rust"}: cargo::core::compiler::fingerprint: fingerprint error for lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust)/Check { test: false }/TargetInner { name: "lc3-vm-rust", doc: true, ..: with_path("/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust/src/main.rs", Edition2021) }
+   0.016575250s  INFO prepare_target{force=false package_id=lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust) target="lc3-vm-rust"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust/target/debug/.fingerprint/lc3-vm-rust-560dd4bb765cd04a/bin-lc3-vm-rust`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: std::backtrace::Backtrace::capture
+   2: cargo_util::paths::read_bytes
+   3: cargo_util::paths::read
+   4: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   5: cargo::core::compiler::fingerprint::prepare_target
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: std::rt::lang_start_internal
+  17: _main
+   0.016717959s  INFO prepare_target{force=false package_id=lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust) target="lc3-vm-rust"}: cargo::core::compiler::fingerprint: fingerprint error for lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust)/Check { test: true }/TargetInner { name: "lc3-vm-rust", doc: true, ..: with_path("/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust/src/main.rs", Edition2021) }
+   0.016721209s  INFO prepare_target{force=false package_id=lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust) target="lc3-vm-rust"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust/target/debug/.fingerprint/lc3-vm-rust-2ba6fd7460c35a1f/test-bin-lc3-vm-rust`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: std::backtrace::Backtrace::capture
+   2: cargo_util::paths::read_bytes
+   3: cargo_util::paths::read
+   4: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   5: cargo::core::compiler::fingerprint::prepare_target
+   6: cargo::core::compiler::compile
+   7: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   8: cargo::ops::cargo_compile::compile_ws
+   9: cargo::ops::cargo_compile::compile_with_exec
+  10: cargo::ops::cargo_compile::compile
+  11: cargo::commands::check::exec
+  12: <cargo::cli::Exec>::exec
+  13: cargo::main
+  14: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  15: std::rt::lang_start::<()>::{closure#0}
+  16: std::rt::lang_start_internal
+  17: _main
+    Checking libc v0.2.179
+    Checking termios v0.3.3
+    Checking lc3-vm-rust v0.1.0 (/Users/ranjandasgupta/Downloads/ranjan42/ranjan42.github.io/lc3-vm-rust)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.77s
