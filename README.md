@@ -46,10 +46,24 @@ cargo build --release
 ## Running Programs
 
 ```bash
+# Run directly with cargo
+cargo run --release -- program.obj
+
+# Or run the compiled binary
 ./target/release/lc3-vm-rust program.obj
 ```
 
-The VM expects LC-3 binary files (.obj) in big-endian format with 16-bit words.
+The VM expects LC-3 binary files (`.obj`) in big-endian format with 16-bit words.
+
+### Assembling Programs
+
+Since this is a VM, you need compiled LC-3 object files. You can write LC-3 assembly code (`.asm`) and compile it using an assembler.
+
+Online Assemblers:
+- [LC-3 Web Assembler](https://lc3.chiragsakhuja.com/)
+
+CLI Assemblers:
+- [lc3tools](https://github.com/chiragsakhuja/lc3tools)
 
 ## Project Structure
 
@@ -105,4 +119,3 @@ Supported system calls:
 ## License
 
 Educational use. See original LC-3 resources for details.
-# lc3-vm-rust
